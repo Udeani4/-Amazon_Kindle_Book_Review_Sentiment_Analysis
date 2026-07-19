@@ -1,0 +1,8 @@
+ipykernel
+pandas
+numpy
+nltk
+typing_extensions
+beautifulsoup4
+lxml
+scikit-learn
